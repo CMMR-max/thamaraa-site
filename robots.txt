@@ -1,3 +1,4 @@
 User-agent: *
-Allow: /
-Disallow: /admin/
+Allow: /thamaraa-site/
+Disallow: /thamaraa-site/admin/
+Sitemap: https://cmmr-max.github.io/thamaraa-site/sitemap.xml
