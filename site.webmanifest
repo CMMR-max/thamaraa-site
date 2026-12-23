@@ -1,0 +1,16 @@
+{
+  "name": "Thamaraa",
+  "short_name": "Thamaraa",
+  "description": "Women's Indian traditional wear in Banjara Hills, Hyderabad.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#26060f",
+  "theme_color": "#26060f",
+  "icons": [
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
